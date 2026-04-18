@@ -181,8 +181,17 @@
   .h-\[46px\] {
     height: 46px;
   }
+  .h-\[52px\] {
+    height: 52px;
+  }
+  .h-\[92px\] {
+    height: 92px;
+  }
   .h-\[102px\] {
     height: 102px;
+  }
+  .h-\[114px\] {
+    height: 114px;
   }
   .h-\[120px\] {
     height: 120px;
@@ -202,6 +211,12 @@
   .h-\[809px\] {
     height: 809px;
   }
+  .h-\[819px\] {
+    height: 819px;
+  }
+  .h-\[839px\] {
+    height: 839px;
+  }
   .w-\[76px\] {
     width: 76px;
   }
@@ -211,14 +226,35 @@
   .w-\[138px\] {
     width: 138px;
   }
+  .w-\[271px\] {
+    width: 271px;
+  }
+  .w-\[331px\] {
+    width: 331px;
+  }
   .w-\[383px\] {
     width: 383px;
   }
   .w-\[403px\] {
     width: 403px;
   }
+  .w-\[426px\] {
+    width: 426px;
+  }
+  .w-\[428px\] {
+    width: 428px;
+  }
+  .w-\[433px\] {
+    width: 433px;
+  }
+  .w-\[456px\] {
+    width: 456px;
+  }
   .w-\[482px\] {
     width: 482px;
+  }
+  .w-\[522px\] {
+    width: 522px;
   }
   .max-w-\[1440px\] {
     max-width: 1440px;
@@ -241,11 +277,20 @@
   .justify-center {
     justify-content: center;
   }
+  .gap-\[20px\] {
+    gap: 20px;
+  }
   .gap-y-\[20px\] {
     row-gap: 20px;
   }
+  .gap-y-\[30px\] {
+    row-gap: 30px;
+  }
   .gap-y-\[40px\] {
     row-gap: 40px;
+  }
+  .gap-y-\[48px\] {
+    row-gap: 48px;
   }
   .rounded-\[6px\] {
     border-radius: 6px;
@@ -281,12 +326,19 @@
   .text-\[24px\] {
     font-size: 24px;
   }
+  .text-\[48px\] {
+    font-size: 48px;
+  }
   .text-\[50px\] {
     font-size: 50px;
   }
   .font-\[400\] {
     --tw-font-weight: 400;
     font-weight: 400;
+  }
+  .font-\[600\] {
+    --tw-font-weight: 600;
+    font-weight: 600;
   }
   .font-\[700\] {
     --tw-font-weight: 700;
@@ -324,6 +376,21 @@
       display: none;
     }
   }
+  .lg\:h-\[92px\] {
+    @media (width >= 64rem) {
+      height: 92px;
+    }
+  }
+  .lg\:w-\[428px\] {
+    @media (width >= 64rem) {
+      width: 428px;
+    }
+  }
+  .lg\:w-\[522px\] {
+    @media (width >= 64rem) {
+      width: 522px;
+    }
+  }
   .lg\:flex-row {
     @media (width >= 64rem) {
       flex-direction: row;
@@ -337,6 +404,11 @@
   .lg\:justify-center {
     @media (width >= 64rem) {
       justify-content: center;
+    }
+  }
+  .lg\:justify-evenly {
+    @media (width >= 64rem) {
+      justify-content: space-evenly;
     }
   }
 }
